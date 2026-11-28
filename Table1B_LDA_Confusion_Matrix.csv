@@ -1,0 +1,3 @@
+Actual Outcome,Pred. Uninjured (0),Pred. Injured (1),Class Rate
+Uninjured (n = 400),TN = 383.0 ± 0.9,FP = 17.0 ± 0.9,Specificity: 95.75%
+Injured (n = 400),FN = 18.6 ± 0.5,TP = 381.4 ± 0.5,Sensitivity: 95.35%

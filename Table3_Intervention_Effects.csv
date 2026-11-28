@@ -1,0 +1,4 @@
+RCA Group,Baseline p (%),Post-Lifestyle p' (%),Risk Drop Δp (pp),% Below 0.70 (Exited High),% Below 0.35 (Reached Low)
+"Type A (Modifiable-Dominant, SR <= 0.0)",96.6 ± 0.3,17.9 ± 0.9,78.7 ± 0.6,89.9%,79.0%
+"Type B (Mixed-Origin, 0.0 < SR <= 1.0)",98.0 ± 0.4,24.8 ± 0.7,73.2 ± 0.7,84.0%,72.7%
+"Type C (Structural-Dominant, SR > 1.0)",98.8 ± 0.0,38.1 ± 0.4,60.7 ± 0.4,73.6%,57.1%

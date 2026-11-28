@@ -1,0 +1,4 @@
+Strategy,Expected Injuries Prevented,NNT
+Strategy X: Top-100 by Overall Risk (p),27.58 ± 0.61,3.63
+Strategy Y: Top-100 by Baseline Lifestyle MR,52.92 ± 0.57,1.89
+Strategy Z: Top-100 by Actual Δp (Oracle),97.13 ± 0.05,1.03

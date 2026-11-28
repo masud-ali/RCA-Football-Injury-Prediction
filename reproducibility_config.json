@@ -1,0 +1,51 @@
+{
+  "dataset_shape": [
+    800,
+    23
+  ],
+  "class_balance": {
+    "0": 400,
+    "1": 400
+  },
+  "position_counts": {
+    "Midfielder": 213,
+    "Defender": 204,
+    "Forward": 197,
+    "Goalkeeper": 186
+  },
+  "max_vif": 1.541,
+  "structural_historical_features": [
+    "Age",
+    "BMI",
+    "Position_Forward",
+    "Position_Goalkeeper",
+    "Position_Midfielder",
+    "Previous_Injury_Count",
+    "Matches_Played_Past_Season"
+  ],
+  "modifiable_physical_features": [
+    "Training_Hours_Per_Week",
+    "Knee_Strength_Score",
+    "Hamstring_Flexibility",
+    "Reaction_Time_ms",
+    "Balance_Test_Score",
+    "Sprint_Speed_10m_s",
+    "Agility_Score"
+  ],
+  "modifiable_lifestyle_features": [
+    "Sleep_Hours_Per_Night",
+    "Stress_Level_Score",
+    "Nutrition_Quality_Score",
+    "Warmup_Routine_Adherence"
+  ],
+  "reference_category": "Position_Defender",
+  "seeds": [
+    42,
+    100,
+    2024,
+    2025,
+    2026
+  ],
+  "high_risk_threshold": 0.7,
+  "low_risk_target": 0.35
+}
